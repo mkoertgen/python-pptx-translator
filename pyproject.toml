@@ -1,0 +1,26 @@
+[project]
+name = "pptx-translator"
+version = "0.1.0"
+description = "Translate PPTX files while preserving layout by maintaining text length"
+readme = "README.md"
+requires-python = ">=3.10"
+dependencies = [
+    "click>=8.1.7",
+    "deepl>=1.18.0",
+    "python-dotenv>=1.0.0",
+    "lxml>=5.1.0",
+]
+
+[project.scripts]
+pptx-translate = "pptx_translator.cli:cli"
+
+[build-system]
+requires = ["hatchling"]
+build-backend = "hatchling.build"
+
+[tool.uv]
+dev-dependencies = [
+    "pytest>=8.0.0",
+    "black>=24.0.0",
+    "ruff>=0.1.0",
+]
